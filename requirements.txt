@@ -1,0 +1,11 @@
+streamlit>=1.56
+streamlit-webrtc>=0.64
+av>=16
+deepface>=0.0.99
+tf-keras>=2.21
+tensorflow>=2.21
+mediapipe>=0.10.33
+opencv-python>=4.13
+numpy>=2
+pandas>=3
+pillow>=12

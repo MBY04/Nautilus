@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime data (accounts, scans, biometric images) - never commit
+data/
+users.json
+scans.json
+scanned_images/
+face_db/
+*.pkl
+
+# Local config / editors
+.streamlit/secrets.toml
+.vscode/
+.idea/
+tests/samples/
