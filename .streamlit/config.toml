@@ -1,0 +1,47 @@
+[server]
+maxUploadSize = 15
+# Skips Streamlit's first-run e-mail prompt; open http://localhost:8501 yourself.
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+
+# Light and dark variants; Streamlit follows the visitor's system setting and lets them
+# switch from the app menu. Accent: teal.
+[theme]
+baseRadius = "0.75rem"
+buttonRadius = "0.6rem"
+showWidgetBorder = true
+showSidebarBorder = true
+headingFontWeights = [700, 650, 600]
+headingFontSizes = ["2rem", "1.4rem", "1.15rem"]
+metricValueFontSize = "1.75rem"
+metricValueFontWeight = 650
+chartCategoricalColors = ["#0D9488"]
+
+[theme.light]
+primaryColor = "#0D9488"
+backgroundColor = "#F7F9FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+borderColor = "#E2E8F0"
+linkColor = "#0F766E"
+
+[theme.light.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F9"
+
+[theme.dark]
+primaryColor = "#14B8A6"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#111A2E"
+textColor = "#E5EAF2"
+borderColor = "#22304A"
+linkColor = "#5EEAD4"
+
+[theme.dark.sidebar]
+backgroundColor = "#0E1626"
+secondaryBackgroundColor = "#16223A"
